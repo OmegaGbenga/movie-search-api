@@ -1,0 +1,129 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);@import url(https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "poppins", "roboto", sans-serif;
+}
+
+body{
+    background: linear-gradient(160deg, #050E3C,#fff,#234C6A);
+    height: auto;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header{
+    display: flex;
+    width: 100%;
+    height: 50px;
+    background-color: #7132CA;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h5{
+    font-weight: 700;
+    color: #fff;
+    margin: 20px;
+    cursor: pointer;
+}
+
+.smallerror small{
+    font-size: 0.7rem;
+    color: red;
+    font-weight: 700;
+    display: none;
+}
+
+h5:hover{
+    color: #000;
+}
+input{
+    padding: 10px;
+    width: 260px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+input:focus{
+    outline: none;
+}
+
+button{
+    width: 100px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #87BAC3;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+.movie-wrapper{
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 10px;
+    gap: 10px;
+}
+.movie-container{
+    width: 250px;
+    height: 330px;
+    background-color: #473472;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: left;
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+
+.thumbnail{
+    width: 250px;
+    height: 200px;
+    /* background-color: #87BAC3; */
+    padding: 10px;
+}
+
+.thumbnail img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+   
+}
+.movie-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    width: 100%;
+    color: #fff;
+    flex-wrap: nowrap;
+}
+
+.like{
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 3px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.5s pop;
+}
+
+.like.active{
+    color: red;
+}
+.like:hover{
+    font-size: 1.5rem;
+}
+
